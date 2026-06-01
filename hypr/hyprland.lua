@@ -1,0 +1,8 @@
+require("configs.looks.monitor")
+require("configs.functionality.binds")
+require("configs.functionality.devices")
+require("configs.functionality.autostart")
+require("configs.looks.blur")
+require("configs.env-variables")
+require("configs.general")
+require("configs.looks.deco")

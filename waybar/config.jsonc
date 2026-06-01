@@ -1,0 +1,57 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 40,
+
+  "modules-left": ["hyprland/workspaces"],
+  "modules-center": ["clock", "custom/music"],
+  "modules-right": ["battery", "network", "wireplumber", "cpu"],
+
+  "hyprland/workspaces": {
+    "disable-scroll": true,
+    "all-outputs": true
+  },
+
+  "clock": {
+    "format": "{:%H:%M}",
+    "tooltip-format": "{:%A, %d %B %Y}"
+  },
+  
+  "battery": {
+    "format": "󱐋  {capacity}%"
+  },
+
+  "network": {
+    "format-wifi": "  {signalStrength}%",
+    "format-ethernet": "󰈀  Connected",
+    "format-disconnected": "  Offline",
+    "on-click": "kitty nmtui"
+  },
+
+  "cpu": {
+    "format": "  {usage}%"
+  },
+
+  "custom/music": {
+    "format": " {}",
+    "exec": "playerctl metadata --format '{{ artist }} - {{ title }}'",
+    "interval": 1,
+    "return-type": "text",
+    "max-length": 40,
+    "on-click": "playerctl pause || playerctl play"
+  },
+
+  "wireplumber": {
+      "format": "{icon} {volume}%",
+      "format-muted": "󰝟",
+      "format-icons": {
+        "default": ["󰕿", "󰖀", "󰕾"]
+      },
+      "on-click":       "pkill pavucontrol && pavucontrol || pavucontrol",
+      "on-click-right": "playerctl --all-players pause"
+      },
+
+  "tray": {
+    "spacing": 10
+  }
+}

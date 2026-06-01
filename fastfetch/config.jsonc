@@ -1,0 +1,49 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  
+  "logo": {
+    "type": "kitty",
+    "source": "/home/aves/Documents/Fastfetch/images.jpg",
+    "width": 45,
+    "height": 20
+  },
+
+  "display": {
+    "color": {
+      "keys": "white",
+      "title": "magenta"
+    }
+  },
+
+  "modules": [
+    "title",
+    {
+      "type": "custom",
+      "format": "|"
+    },
+    {
+      "type": "os",
+      "key": "| System 󰣇 ",
+      "format": "~Arch (btw)~"
+    },
+    {
+      "type": "custom",
+      "format": "|"
+    },
+    {
+      "type": "kernel",
+      "key": "| Version  ",
+      "format": "{release}"
+    },
+    {
+      "type": "custom",
+      "format": "|"
+    },
+    {
+      "type": "memory",
+      "key": "| Memory Used ",
+    },
+    "break",
+    "colors"
+  ],
+}
