@@ -5,7 +5,7 @@ local browser = "zen-browser"
 
 local mainMod = "SUPER"
 
-hl.bind("SUPER + Q", hl.dsp.exec_cmd(terminal))
+hl.bind("SUPER + RETURN", hl.dsp.exec_cmd(terminal))
 hl.bind("ALT + SPACE", hl.dsp.exec_cmd(menu))
 hl.bind("SUPER + F", hl.dsp.exec_cmd(filemanager))
 hl.bind("SUPER + E", hl.dsp.exec_cmd("~/.config/hypr/configs/scripts/edit-menu.sh"))
